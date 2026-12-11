@@ -1,4 +1,4 @@
-package io.github.bizcub.bubbletrail.platform;
+package io.github.bizcub.bubbletrail.forge;
 
 import io.github.bizcub.bubbletrail.client.BubbleTrail;
 import net.minecraft.client.Minecraft;
@@ -9,8 +9,8 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLEnvironment;
 
 @Mod("bubble_trail")
-public final class Forge {
-    public Forge(FMLJavaModLoadingContext context) {
+public final class ForgeEntrypoint {
+    public ForgeEntrypoint(FMLJavaModLoadingContext context) {
         context.registerExtensionPoint(DisplayTest.class, DisplayTest.IGNORE_ALL_VERSION);
         if (FMLEnvironment.dist.isClient()) {
             Client.register();

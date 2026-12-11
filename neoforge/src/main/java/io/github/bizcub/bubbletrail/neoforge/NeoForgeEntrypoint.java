@@ -1,4 +1,4 @@
-package io.github.bizcub.bubbletrail.platform;
+package io.github.bizcub.bubbletrail.neoforge;
 
 import io.github.bizcub.bubbletrail.client.BubbleTrail;
 import net.minecraft.client.Minecraft;
